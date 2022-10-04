@@ -2,7 +2,8 @@ Welcome to the fishcord wiki!
 
 # Fishcord Design Documents
 
-- Link to Fishcord
+Link to Fishcord
+
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
