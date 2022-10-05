@@ -1,0 +1,18 @@
+HTML
+
+* `GET /` - `StaticPagesController#root`
+
+API Endpoints
+
+`session`
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
+
+`users`
+* `GET /api/users` - displays the user's index with all of their friends 
+* `POST /api/users` - user sign up page
+
+`servers`
+* `GET /api/servers` - displays the server's index with all of its channels/users etc.
+* `POST /api/servers` - new server page
+* `GET /api/servers/server_id:/channel_id:` - channel show page
