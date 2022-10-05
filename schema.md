@@ -49,12 +49,13 @@
 - `belongs_to owner`
 - `has many users`
 
-## `channel`
+## `channels`
 
-| channel      | data type | details                        |
+| channels     | data type | details                        |
 | :----------- | :-------: | :--------------------          |
 | `id`         |  integer  | not null, primary key          |
 | `server_id`  |  integer  | not null, foreign_key          |
+| `name`       |  string   | not null                       |
 | `user_id`    |  integer  | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
