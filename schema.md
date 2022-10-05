@@ -38,6 +38,7 @@
 | servers      | data type | details                        |
 | :----------- | :-------: | :--------------------          |
 | `id`         |  integer  | not null, primary key          |
+| `name`       |  string   | not null                       |
 | `owner_id`   |  integer  | not null, foreign_key          |
 | `user_id`    |  integer  | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
