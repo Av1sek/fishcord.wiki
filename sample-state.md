@@ -52,9 +52,6 @@
      }
     }
   },
-  ui: {
-    loading: true/false
-  },
   errors: {
     login: ["Incorrect username/password combination"],
     signup: ["Invalid username/email already exists", "Invalid username/email/password, incorrect format"]
