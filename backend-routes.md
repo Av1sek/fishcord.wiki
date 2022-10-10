@@ -20,13 +20,13 @@ API Endpoints
 * `DELETE /api/servers/:id/edit` - server delete page
 
 `channels`
-* `GET /api/channels/:channel_id` - channel show page
+* `GET /api/channels/:channelId` - channel show page
 * `POST /api/channels/new` - new channel page
 * `PATCH /api/channels/:id/edit` - edit server page
 * `DELETE /api/channels/:id/edit` - channel edit page
 
 `messages`
-* `GET /api/messages/:message_id` - message show
+* `GET /api/messages/:messageId` - message show
 * `POST /api/messages/new` - new message page
 * `PATCH /api/messages/:id/edit` - edit message page
 * `DELETE /api/messages/:id/edit` - message edit page
