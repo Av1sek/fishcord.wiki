@@ -25,11 +25,13 @@
 | :----------- | :-------: | :----------------------------- |
 | `id`         |  integer  | not null, primary key          |
 | `user_id`    |  integer  | not null, indexed, foreign key |
+| `channel_id` |  integer  | not null, indexed, foreign key |
 | `content`    | text      | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `user_id` references `users`
+- `user_id` references `channel`
 - index on `user_id`
 - `belongs_to user`
 
