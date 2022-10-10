@@ -14,5 +14,7 @@ API Endpoints
 
 `servers`
 * `GET /api/servers` - displays the server's index with all of its channels/users etc.
-* `POST /api/servers` - new server page
-* `GET /api/servers/server_id:/channel_id:` - channel show page
+* `POST /api/servers/new` - new server page
+
+`channels`
+* `GET /api/channels/:channel_id` - channel show page
