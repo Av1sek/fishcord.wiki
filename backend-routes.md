@@ -18,3 +18,7 @@ API Endpoints
 
 `channels`
 * `GET /api/channels/:channel_id` - channel show page
+* `POST /api/channels/new` - new channel page
+
+`messages`
+* `GET /api/`
