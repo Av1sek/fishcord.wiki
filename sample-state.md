@@ -1,4 +1,4 @@
-```
+js```
 {
   entities: {
 
@@ -38,16 +38,16 @@
      servers: {
         1: {
            id: 1, 
-           owner_id: 1,
-           user_id: [1,2,3]
+           ownerId: 1,
+           userId: [1,2,3]
         }
      },
      channels: {
         1: {
            id: 1, 
            name: "general",
-           server_id: 1,
-           user_id: [1,2,3]
+           serverId: 1,
+           userId: [1,2,3]
         }
      }
     }
